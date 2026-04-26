@@ -4,13 +4,13 @@
 
 ---
 
-## 🚀 Features
+## Features
 
 | Feature | Original | Pro Version |
 |---|---|---|
 | Gestures | 5 basic | 7 + pinch |
 | Drawing | None | Air Canvas with smoothing |
-| Undo / Erase | None | ✅ Gesture-triggered |
+| Undo / Erase | None |  Gesture-triggered |
 | Brush control | None | Pinch to resize |
 | Color switching | None | Gesture or keyboard |
 | Save canvas | None | Gesture + keyboard |
@@ -81,11 +81,3 @@ render_*()        — Modular UI panel renderers
 4. **Modular renderers** — Each panel is an independent function; easy to extend
 
 ---
-
-## 💡 Interview Talking Points
-
-- **MediaPipe** provides 21 3D landmarks per hand at ~30ms inference on CPU
-- **Gesture logic** uses finger joint y-coordinate comparisons (no ML training needed)
-- **Smoothing** via lerp prevents shaky lines without adding input lag
-- **State machine** (`draw_mode`, `erase_mode`) cleanly separates intent from rendering
-- **Extensible**: add new gestures by adding one entry to the `GESTURES` dict
