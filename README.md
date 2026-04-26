@@ -1,2 +1,2 @@
 # Hand-Tracking-Pro
-Real-time hand gesture controller with an Air Canvas draw in the air using your webcam, powered by MediaPipe and Pygame.
+✋ Draw with your finger in mid-air 8 gestures, stroke undo, pinch-to-resize brush, and a cyberpunk dashboard UI. No ML training needed.
